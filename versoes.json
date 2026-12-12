@@ -1,5 +1,16 @@
 [
     {
+        "versao":  "0.4.3",
+        "data":  "12/12/2026",
+        "novidades":  [
+                          "Novo botão Configurações, para escolher entre H.264 (o padrão) e H.265. A coluna Situação mostra qual está em uso.",
+                          "No Wi-Fi e por IP, a prioridade Equilibrado atrasa a imagem em 50 ms para o movimento ficar mais regular. Resposta rápida não muda.",
+                          "O Pelex avisa quando os fps escolhidos passam do que o celular garante e sugere outra qualidade.",
+                          "Com a janela no tamanho mínimo, as últimas opções não ficam mais cortadas."
+                      ],
+        "sha256":  "61c0fb4f18b88f231ecea3dde604b61db54b1184234ee3c69f41062245212f62"
+    },
+    {
         "versao":  "0.4.2",
         "data":  "12/12/2026",
         "novidades":  [
