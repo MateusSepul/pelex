@@ -1,5 +1,14 @@
 [
     {
+        "versao":  "0.4.1",
+        "data":  "12/12/2026",
+        "novidades":  [
+                          "Desfaz a 0.4, que saiu do ar. O programa volta a funcionar como na 0.3, sem o registro da transmissão e sem a linha de frametime.",
+                          "Quem está na 0.3 não vai notar diferença."
+                      ],
+        "sha256":  "e0ff4fc0440587827a2ce4baea309ba41b6e6aa33b69bd26e2195e9d0af928c6"
+    },
+    {
         "versao":  "0.3",
         "data":  "12/12/2026",
         "novidades":  [
