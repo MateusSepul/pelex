@@ -1,5 +1,14 @@
 [
     {
+        "versao":  "0.4.4",
+        "data":  "12/12/2026",
+        "novidades":  [
+                          "Um jogo ou programa pesado aberto no PC atrapalha menos a transmissão: o espelhamento agora tem prioridade um pouco acima do normal no Windows.",
+                          "Com o PC folgado, nada muda. Os detalhes técnicos mostram quando a prioridade está ativa."
+                      ],
+        "sha256":  "b3a780245692a86d8139185fe727b4254d8ab512bce7f284bbbab36090cd88d4"
+    },
+    {
         "versao":  "0.4.3",
         "data":  "12/12/2026",
         "novidades":  [
