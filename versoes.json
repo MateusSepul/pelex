@@ -1,0 +1,27 @@
+[
+    {
+        "versao":  "0.3",
+        "data":  "12/12/2026",
+        "novidades":  [
+                          "Aviso de versão nova ao abrir o programa, com as novidades e o botão para atualizar."
+                      ],
+        "sha256":  "f0a361554e995923a83cb0a48021b3a09d4756ac36dccc32ebc2fb7b31aeae37"
+    },
+    {
+        "versao":  "0.2",
+        "data":  "11/12/2026",
+        "novidades":  [
+                          "Escolha de 30, 60, 90 ou 120 fps para cada tipo de conexão.",
+                          "Contador de fps sobre a imagem, com Ctrl + \"."
+                      ],
+        "sha256":  "d69f3fe4f2232c516ef7dd5f93ca0888b1f43449819cbee46fc05da310434293"
+    },
+    {
+        "versao":  "0.1",
+        "data":  "11/12/2026",
+        "novidades":  [
+                          "Primeira versão: tela e som do celular por cabo, Wi-Fi ou IP."
+                      ],
+        "sha256":  "05f4701895eaee596f5bf28011364588318ce9fc1da0886c77b43b171d4a0554"
+    }
+]
