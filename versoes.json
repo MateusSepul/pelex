@@ -1,5 +1,14 @@
 [
     {
+        "versao":  "0.4.2",
+        "data":  "12/12/2026",
+        "novidades":  [
+                          "No cabo, em 90 e 120 fps, o Pelex avisa o celular do ritmo escolhido. Em alguns aparelhos, isso pode aumentar o fps.",
+                          "No cabo, em 90 e 120 fps, cada quadro pode receber mais dados, para a imagem continuar nítida."
+                      ],
+        "sha256":  "1f0c326497a27cbabfe6d1e396fa838e7a48bd7fca59891bf6af8ad7c76201c8"
+    },
+    {
         "versao":  "0.4.1",
         "data":  "12/12/2026",
         "novidades":  [
