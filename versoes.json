@@ -1,15 +1,5 @@
 [
     {
-        "versao":  "0.4",
-        "data":  "12/12/2026",
-        "novidades":  [
-                          "Registro da transmissão: fps, frametime, Mbps, tamanho da imagem e quadros pulados.",
-                          "Frametime ao lado dos fps, com a linha que mostra cada travada.",
-                          "Botão para copiar os registros e versão do programa no rodapé."
-                      ],
-        "sha256":  "b4bde2b88370d3aa25f911a69978f8443e6ff390367ed1bfccdbf3eac70d39e6"
-    },
-    {
         "versao":  "0.3",
         "data":  "12/12/2026",
         "novidades":  [
