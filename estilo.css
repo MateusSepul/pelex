@@ -1,0 +1,95 @@
+:root {
+  --verde: #0e746e;
+  --fundo-escuro: #102c2e;
+  --pelo: #f0a850;
+  --creme: #fff4e0;
+  --pagina: #f3f5f7;
+  --texto: #1c2128;
+  --suave: #55606d;
+  --linha: #d0d6dd;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--pagina);
+  color: var(--texto);
+  font: 1.0625rem/1.6 "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+}
+
+.largura { width: min(1060px, 100% - 40px); margin-inline: auto; }
+
+h1, h2 { line-height: 1.1; text-wrap: balance; }
+h2 { font-size: 1.75rem; margin: 0 0 20px; }
+img { max-width: 100%; height: auto; display: block; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--pelo); outline-offset: 3px; }
+
+/* A franja cai do alto da página, como a da logo. */
+.topo {
+  background: url("franja.svg") repeat-x top center / 480px 92px, var(--verde);
+  color: var(--creme);
+  padding: 132px 0 64px;
+}
+.topo-grade { display: grid; grid-template-columns: 1.25fr 1fr; gap: 48px; align-items: center; }
+.topo h1 { font-size: clamp(3.75rem, 11vw, 7rem); font-weight: 800; letter-spacing: -0.04em; margin: 0 0 12px; }
+.topo p { margin: 0 0 16px; max-width: 48ch; text-wrap: balance; }
+.topo .chamada { font-size: clamp(1.375rem, 3vw, 1.75rem); line-height: 1.3; font-weight: 600; }
+.logo { width: min(360px, 100%); justify-self: end; }
+
+.baixar {
+  display: inline-block;
+  margin: 12px 0 14px;
+  padding: 16px 30px;
+  border-radius: 10px;
+  background: var(--pelo);
+  color: var(--fundo-escuro);
+  font-size: 1.1875rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+.baixar:hover { background: #ffbe6b; }
+.baixar:focus-visible { outline-color: var(--creme); }
+.topo .detalhe { font-size: 0.9375rem; margin: 0; }
+
+.aviso { margin-top: 32px; padding: 16px 20px; background: #fff4d6; border-radius: 8px; }
+
+section { padding: 56px 0 0; }
+
+.conexoes { display: grid; grid-template-columns: 1fr 1.5fr; gap: 48px; align-items: center; }
+.conexoes img { border: 1px solid var(--linha); border-radius: 8px; }
+dl { margin: 0; }
+dt { font-weight: 700; font-size: 1.125rem; }
+dd { margin: 2px 0 18px; color: var(--suave); }
+
+.passos { margin: 0; padding-left: 1.4em; max-width: 72ch; }
+.passos li { padding-left: 8px; margin-bottom: 14px; }
+.passos li::marker { font-weight: 700; color: var(--verde); }
+em { font-style: normal; font-weight: 600; }
+
+.duas { display: grid; grid-template-columns: 1fr 1.3fr; gap: 48px; }
+.duas ul { margin: 0; padding-left: 1.2em; }
+.duas li { margin-bottom: 8px; }
+.duas p { margin: 0 0 14px; }
+code {
+  display: block;
+  margin: 0 0 16px;
+  padding: 12px 14px;
+  background: #fff;
+  border: 1px solid var(--linha);
+  border-radius: 6px;
+  font: 0.875rem/1.5 Consolas, ui-monospace, monospace;
+  overflow-wrap: anywhere;
+}
+
+footer { margin-top: 64px; padding: 28px 0; background: var(--fundo-escuro); color: var(--creme); font-size: 0.9375rem; }
+footer p { margin: 0; max-width: 75ch; }
+
+@media (max-width: 760px) {
+  .topo { padding: 112px 0 44px; }
+  .topo-grade, .conexoes, .duas { grid-template-columns: 1fr; gap: 32px; }
+  .logo { width: 200px; justify-self: start; grid-row: 1; }
+  .baixar { display: block; text-align: center; }
+  section { padding-top: 44px; }
+}

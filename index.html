@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pelex: a tela e o som do celular no PC</title>
+<meta name="description" content="Programa leve para Windows que mostra a tela e toca o som do celular Android no PC, por cabo, Wi-Fi ou IP.">
+<meta name="theme-color" content="#0e746e">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Pelex">
+<meta property="og:description" content="A tela e o som do seu celular Android no PC, por cabo, Wi-Fi ou IP.">
+<meta property="og:image" content="https://mateussepul.github.io/pelex/logo.png">
+<link rel="icon" href="app.ico">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+<header class="topo">
+  <div class="largura topo-grade">
+    <div>
+      <h1>Pelex</h1>
+      <p class="chamada">A tela e o som do seu celular Android no PC.</p>
+      <p>Conecte por cabo, Wi-Fi ou IP. O som tem prioridade: sem perdas no cabo e em alta qualidade pela rede.</p>
+      <a class="baixar" href="Pelex-portatil.zip" download>Baixar para Windows</a>
+      <p class="detalhe">Versão 0.1, 131 KB. Windows 10 ou 11. Grátis e sem instalação.</p>
+    </div>
+    <img class="logo" src="logo.png" width="400" height="400" alt="Logo do Pelex: um celular coberto de pelo, com franja caindo na tela">
+  </div>
+</header>
+
+<main>
+  <p class="largura aviso"><strong>Esta é uma versão de teste.</strong> Ela ainda não foi experimentada em muitos celulares. Se algo falhar, copie o texto de "Detalhes técnicos", no próprio programa, e mande para quem passou este link a você.</p>
+
+  <section class="largura conexoes">
+    <div>
+      <h2>Três jeitos de conectar</h2>
+      <dl>
+        <dt>Cabo USB</dt>
+        <dd>O mais estável, com menos atraso. Som FLAC, sem perdas.</dd>
+        <dt>Wi-Fi</dt>
+        <dd>Com o PC e o celular na mesma rede. Som Opus de 320 kbps.</dd>
+        <dt>Por IP</dt>
+        <dd>De qualquer lugar, com uma VPN como o Tailscale nos dois aparelhos. Som Opus de 192 kbps.</dd>
+      </dl>
+    </div>
+    <img src="janela.png" width="960" height="700" alt="Janela do Pelex com as abas Cabo USB, Wi-Fi e Por IP, um celular pronto na lista e as opções de som e imagem">
+  </section>
+
+  <section class="largura">
+    <h2>Na primeira vez</h2>
+    <ol class="passos">
+      <li><strong>Libere o celular.</strong> Em <em>Configurações &gt; Sobre o telefone</em>, toque 7 vezes em <em>Número da versão</em>. Depois, em <em>Opções do desenvolvedor</em>, ligue a <em>Depuração USB</em>.</li>
+      <li><strong>Abra o Pelex.</strong> Extraia o arquivo .zip, abra o <em>Pelex.exe</em> e clique em <em>Baixar agora</em>. Ele busca o motor de captura, de 11 MB, uma única vez.</li>
+      <li><strong>Conecte o cabo.</strong> Aceite o aviso que aparece no celular e clique em <em>Espelhar agora</em>.</li>
+      <li><strong>Quer tirar o cabo?</strong> Na aba <em>Wi-Fi</em> ou <em>Por IP</em>, clique em <em>Ativar pelo cabo</em>. O Pelex descobre o IP do celular sozinho.</li>
+    </ol>
+  </section>
+
+  <section class="largura duas">
+    <div>
+      <h2>Funciona no seu celular?</h2>
+      <ul>
+        <li><strong>Android 11 ou mais novo:</strong> imagem e som.</li>
+        <li><strong>Android 5 a 10:</strong> só imagem. O sistema não libera o som.</li>
+        <li><strong>iPhone:</strong> não funciona.</li>
+      </ul>
+    </div>
+    <div>
+      <h2>Segurança</h2>
+      <p>O Windows pode avisar que não conhece o programa, porque ele ainda não tem assinatura digital. Antes de continuar, confira se o arquivo é o original. O SHA-256 dele é:</p>
+      <code>05f4701895eaee596f5bf28011364588318ce9fc1da0886c77b43b171d4a0554</code>
+      <p>Para usar fora de casa, prefira uma VPN. Não abra a porta 5555 do celular no roteador: ela dá controle do aparelho.</p>
+      <p>Quando terminar de usar, desligue a Depuração USB.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="largura">
+    <p>A captura de tela e som é feita pelo <a href="https://github.com/Genymobile/scrcpy">scrcpy</a>, programa de código aberto da Genymobile, sob a licença Apache 2.0. O Pelex é um projeto independente.</p>
+  </div>
+</footer>
+
+</body>
+</html>
