@@ -195,6 +195,7 @@
         campo.textContent = texto(n);
         campo.hidden = false;
       });
+      if (total === 0) return; // "baixado 0 vezes" no topo afastaria quem chega
       var campoTotal = document.querySelector('[data-total]');
       campoTotal.textContent = 'Já baixado ' + (total === 1 ? '1 vez' : total.toLocaleString('pt-BR') + ' vezes') + '.';
       campoTotal.hidden = false;
