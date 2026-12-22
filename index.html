@@ -21,8 +21,8 @@
       <h1>Pelex</h1>
       <p class="chamada">A tela e o som do seu celular Android no PC.</p>
       <p>Conecte por cabo, Wi-Fi ou IP. O som tem prioridade: sem perdas no cabo e em alta qualidade pela rede. A imagem vai de 30 a 120 fps, você escolhe.</p>
-      <a class="baixar" href="https://github.com/MateusSepul/pelex/releases/download/v0.4.4/Pelex-0.4.4.zip">Baixar para Windows</a>
-      <p class="detalhe">Versão 0.4.4, 148 KB. Windows 10 ou 11. Grátis e sem instalação. <a href="#versoes">Ver todas as versões</a></p>
+      <a class="baixar" href="https://github.com/MateusSepul/pelex/releases/download/v0.4.5/Pelex-0.4.5.zip">Baixar para Windows</a>
+      <p class="detalhe">Versão 0.4.5, 149 KB. Windows 10 ou 11. Grátis e sem instalação. <a href="#versoes">Ver todas as versões</a></p>
       <p class="detalhe contagem" data-total hidden></p>
     </div>
     <img class="logo" src="logo.png" width="400" height="400" alt="Logo do Pelex: um celular coberto de pelo, com franja caindo na tela">
@@ -37,7 +37,7 @@
       <h2>Três jeitos de conectar</h2>
       <dl>
         <dt>Cabo USB</dt>
-        <dd>O mais estável, com menos atraso. Som FLAC, sem perdas.</dd>
+        <dd>O mais estável, com menos atraso. Som sem perdas.</dd>
         <dt>Wi-Fi</dt>
         <dd>Com o PC e o celular na mesma rede. Som Opus de 320 kbps.</dd>
         <dt>Por IP</dt>
@@ -79,6 +79,18 @@
     <p>A mais nova vem primeiro. Se ela der problema no seu celular, experimente a anterior: suas configurações continuam valendo. A partir da 0.3, o próprio Pelex avisa quando sai uma versão nova.</p>
     <p class="nota">A contagem de downloads começou em 13/12/2026. As atualizações feitas pelo próprio Pelex não entram nela.</p>
     <ul class="versoes">
+      <li>
+        <div>
+          <h3>Pelex 0.4.5</h3>
+          <p class="detalhe">22/12/2026, 149 KB<span data-versao="0.4.5" hidden></span></p>
+        </div>
+        <ul><li>No Wi-Fi e por IP, a prioridade Equilibrado agora espera mais para mostrar a imagem: 100 ms no Wi-Fi e 200 ms por IP. Isso deve reduzir os travamentos, mas a resposta ao toque fica um pouco mais lenta.</li><li>Para jogos, use Resposta rápida: nela, a imagem continua sem espera.</li><li>Correção: o som sem perdas em FLAC usava uma espera curta demais, o que podia causar falhas.</li><li>No cabo, o som sem perdas agora usa PCM, com a mesma qualidade e sem a espera maior do FLAC.</li></ul>
+        <a class="baixar-versao" href="https://github.com/MateusSepul/pelex/releases/download/v0.4.5/Pelex-0.4.5.zip">Baixar a 0.4.5</a>
+        <details>
+          <summary>Código SHA-256</summary>
+          <code>ef519b259122b3ec07b7596acc7932e7dccc8aa618bbf4bd142a4279a4321654</code>
+        </details>
+      </li>
       <li>
         <div>
           <h3>Pelex 0.4.4</h3>

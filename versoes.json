@@ -1,5 +1,16 @@
 [
     {
+        "versao":  "0.4.5",
+        "data":  "22/12/2026",
+        "novidades":  [
+                          "No Wi-Fi e por IP, a prioridade Equilibrado agora espera mais para mostrar a imagem: 100 ms no Wi-Fi e 200 ms por IP. Isso deve reduzir os travamentos, mas a resposta ao toque fica um pouco mais lenta.",
+                          "Para jogos, use Resposta rápida: nela, a imagem continua sem espera.",
+                          "Correção: o som sem perdas em FLAC usava uma espera curta demais, o que podia causar falhas.",
+                          "No cabo, o som sem perdas agora usa PCM, com a mesma qualidade e sem a espera maior do FLAC."
+                      ],
+        "sha256":  "ef519b259122b3ec07b7596acc7932e7dccc8aa618bbf4bd142a4279a4321654"
+    },
+    {
         "versao":  "0.4.4",
         "data":  "12/12/2026",
         "novidades":  [
