@@ -1,5 +1,17 @@
 [
     {
+        "versao":  "0.4.6",
+        "data":  "23/12/2026",
+        "novidades":  [
+                          "No cabo, a prioridade Equilibrado agora espera 40 ms para mostrar a imagem. Os quadros aparecem num ritmo mais regular, e a resposta ao toque fica um pouco mais lenta.",
+                          "Para jogos, use Resposta rápida: nela, a imagem continua sem espera.",
+                          "No cabo, o som tem uma reserva maior, para aguentar paradas curtas sem falhar.",
+                          "Se o cabo perder o contato, o Pelex espera o celular voltar por cerca de 20 segundos e continua sozinho.",
+                          "Aviso quando outro programa, como BlueStacks, LDPlayer ou Android Studio, disputa a conexão com o celular."
+                      ],
+        "sha256":  "9a613b0aba99306e40df76730dee92bdec217de8cb4e6df8191e46bf07833c83"
+    },
+    {
         "versao":  "0.4.5",
         "data":  "22/12/2026",
         "novidades":  [
