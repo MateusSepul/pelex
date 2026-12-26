@@ -1,5 +1,15 @@
 [
     {
+        "versao":  "0.4.7",
+        "data":  "26/12/2026",
+        "novidades":  [
+                          "Em Configurações, o botão Abrir arquivos locais abre a pasta onde o Pelex guarda as preferências e o motor de captura.",
+                          "Em Configurações, o botão Limpar cache apaga restos de downloads e motores antigos. Se você confirmar, apaga também o motor atual, que pode ser baixado de novo.",
+                          "Suas preferências e gravações nunca são apagadas pela limpeza."
+                      ],
+        "sha256":  "10aa30e632630d250ed773b03dc82013a785bbb9ea898a602a155723ac46c26f"
+    },
+    {
         "versao":  "0.4.6",
         "data":  "23/12/2026",
         "novidades":  [
